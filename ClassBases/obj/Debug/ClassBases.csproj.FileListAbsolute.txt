@@ -1,0 +1,5 @@
+c:\users\admin\documents\visual studio 2010\Projects\LPOOI_grupo1\ClassBases\bin\Debug\ClassBases.dll
+c:\users\admin\documents\visual studio 2010\Projects\LPOOI_grupo1\ClassBases\bin\Debug\ClassBases.pdb
+c:\users\admin\documents\visual studio 2010\Projects\LPOOI_grupo1\ClassBases\obj\Debug\ResolveAssemblyReference.cache
+c:\users\admin\documents\visual studio 2010\Projects\LPOOI_grupo1\ClassBases\obj\Debug\ClassBases.dll
+c:\users\admin\documents\visual studio 2010\Projects\LPOOI_grupo1\ClassBases\obj\Debug\ClassBases.pdb
