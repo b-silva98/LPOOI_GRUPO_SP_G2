@@ -13,3 +13,18 @@ C:\Users\admin\Documents\Visual Studio 2010\Projects\LPOOI_grupo1\Vistas\obj\x86
 C:\Users\admin\Documents\Visual Studio 2010\Projects\LPOOI_grupo1\Vistas\obj\x86\Debug\Vistas.FrmCliente.resources
 C:\Users\admin\Documents\Visual Studio 2010\Projects\LPOOI_grupo1\Vistas\obj\x86\Debug\Vistas.FrmObraSocial.resources
 C:\Users\admin\Documents\Visual Studio 2010\Projects\LPOOI_grupo1\Vistas\obj\x86\Debug\Vistas.FrmProducto.resources
+\\Vboxsvr\lpoo\LPOOI_grupo1\Vistas\obj\x86\Debug\Vistas.exe
+\\Vboxsvr\lpoo\LPOOI_grupo1\Vistas\obj\x86\Debug\Vistas.pdb
+\\Vboxsvr\lpoo\LPOOI_grupo1\Vistas\bin\Debug\Vistas.exe
+\\Vboxsvr\lpoo\LPOOI_grupo1\Vistas\bin\Debug\Vistas.pdb
+\\Vboxsvr\lpoo\LPOOI_grupo1\Vistas\bin\Debug\ClassBases.dll
+\\Vboxsvr\lpoo\LPOOI_grupo1\Vistas\bin\Debug\ClassBases.pdb
+\\Vboxsvr\lpoo\LPOOI_grupo1\Vistas\obj\x86\Debug\ResolveAssemblyReference.cache
+\\Vboxsvr\lpoo\LPOOI_grupo1\Vistas\obj\x86\Debug\Vistas.FrmCliente.resources
+\\Vboxsvr\lpoo\LPOOI_grupo1\Vistas\obj\x86\Debug\Vistas.FrmLogin.resources
+\\Vboxsvr\lpoo\LPOOI_grupo1\Vistas\obj\x86\Debug\Vistas.FrmObraSocial.resources
+\\Vboxsvr\lpoo\LPOOI_grupo1\Vistas\obj\x86\Debug\Vistas.FrmPrincipal.resources
+\\Vboxsvr\lpoo\LPOOI_grupo1\Vistas\obj\x86\Debug\Vistas.FrmProducto.resources
+\\Vboxsvr\lpoo\LPOOI_grupo1\Vistas\obj\x86\Debug\Vistas.Properties.Resources.resources
+\\Vboxsvr\lpoo\LPOOI_grupo1\Vistas\obj\x86\Debug\GenerateResource.read.1.tlog
+\\Vboxsvr\lpoo\LPOOI_grupo1\Vistas\obj\x86\Debug\GenerateResource.write.1.tlog
