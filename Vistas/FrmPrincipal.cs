@@ -36,12 +36,12 @@ namespace Vistas
 
         private void sistemaToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            
+
         }
 
         private void salirToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            var r = MessageBox.Show("¿Salir?", "Confirmar", MessageBoxButtons.YesNo);
+            var r = MessageBox.Show("¿Salir?", " Confirmar", MessageBoxButtons.YesNo);
             if (r == DialogResult.Yes)
                 Application.Exit();
         }
@@ -56,6 +56,11 @@ namespace Vistas
         private void acercaDeToolStripMenuItem_Click(object sender, EventArgs e)
         {
             MessageBox.Show("Sistema Optica\nUNJu - 2026", "Acerca de");
+        }
+
+        private void FrmPrincipal_Load(object sender, EventArgs e)
+        {
+
         }
 
     }

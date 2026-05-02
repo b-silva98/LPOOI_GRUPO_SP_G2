@@ -53,8 +53,8 @@
             this.btnIngresar.Text = "Ingresar";
             this.btnIngresar.UseVisualStyleBackColor = false;
             this.btnIngresar.Click += new System.EventHandler(this.btnIngresar_Click);
-            this.btnIngresar.MouseLeave += new System.EventHandler(this.btnIngresar_Click);
-            this.btnIngresar.MouseHover += new System.EventHandler(this.btnIngresar_MouseHover);
+            this.btnIngresar.MouseLeave += new System.EventHandler(this.FrmLogin_Load);
+            this.btnIngresar.MouseHover += new System.EventHandler(this.FrmLogin_Load);
             // 
             // usuario
             // 
